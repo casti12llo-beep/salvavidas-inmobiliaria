@@ -134,7 +134,7 @@ a {
     display: flex;
     align-items: center;
     gap: 22px;
-    min-height: 76px;
+    min-height: 84px;
 }
 
 .brand {
@@ -146,8 +146,8 @@ a {
 }
 
 .brand img {
-    width: 52px;
-    height: auto;
+    width: auto;
+    height: 72px;
 }
 
 .brand-text {
@@ -350,17 +350,15 @@ a {
 
 .hero-logo {
     justify-self: center;
-    width: min(340px, 100%);
-    aspect-ratio: 1 / 1;
-    display: grid;
-    place-items: center;
+    width: min(360px, 100%);
     background: #fff;
-    border-radius: 50%;
+    border-radius: 24px;
+    padding: 22px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
 }
 
 .hero-logo img {
-    width: 66%;
+    width: 100%;
     height: auto;
 }
 
@@ -935,12 +933,8 @@ div.card:hover {
         justify-content: center;
     }
 
-    .brand-text small {
-        display: none;
-    }
-
-    .brand-text strong {
-        font-size: 18px;
+    .brand img {
+        height: 60px;
     }
 
     .whatsapp-float {
