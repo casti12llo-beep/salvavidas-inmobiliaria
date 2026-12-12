@@ -1,232 +1,219 @@
 <!DOCTYPE html>
-
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
-<title>Servicios Legales | Salvavidas Legal</title>
+    <title>Servicios Legales | Salvavidas Legal</title>
+    <meta name="description" content="Asesoría jurídica, contratos, procesos civiles, derecho de familia y cobro de cartera con acompañamiento personalizado.">
+    <meta name="theme-color" content="#0c2340">
 
-<link rel="stylesheet" href="css/style.css">
-```
+    <link rel="icon" type="image/png" href="img/favicon.png">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<header>
+<a class="skip" href="#contenido">Ir al contenido</a>
 
+<header class="site-header">
+    <div class="wrap bar">
 
-    <img src="Salvavidas.jpeg" alt="Salvavidas Legal" class="logo">
+        <a class="brand" href="index.html" aria-label="Salvavidas Legal, inicio">
+            <img src="img/logo-emblema.png" alt="" width="52" height="51">
+            <span class="brand-text">
+                <strong>SALVAVIDAS LEGAL</strong>
+                <small>Servicios Legales e Inmobiliarios</small>
+            </span>
+        </a>
 
-    <div>
-        <h1>SALVAVIDAS LEGAL</h1>
-        <p>Servicios Legales e Inmobiliarios</p>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+        <label for="nav-toggle" class="burger" aria-label="Abrir o cerrar el menú"><span></span></label>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="index.html">Inicio</a>
+            <a href="index.html#nosotros">Nosotros</a>
+
+            <div class="menu-desplegable">
+                <a href="index.html#servicios" class="activo">Servicios ▾</a>
+                <div class="submenu">
+                    <a href="legal.html">⚖ Servicios Legales</a>
+                    <a href="insolvencia.html">💼 Insolvencia Económica</a>
+                    <a href="inmobiliaria.html">🏠 Inmobiliaria</a>
+                    <a href="seguros.html">🛡 Seguros</a>
+                </div>
+            </div>
+
+            <a href="https://wa.me/573176360337?text=Hola%20Salvavidas%20Legal,%20quiero%20agendar%20una%20cita%20virtual." target="_blank" rel="noopener">Cita virtual</a>
+            <a href="index.html#contacto">Contacto</a>
+        </nav>
+
+        <a class="header-cta" href="https://wa.me/573176360337" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> 317 636 0337
+        </a>
+
     </div>
-
-    <a href="index.html" class="inicio-btn">
-        ← Inicio
-    </a>
-
-```
-
 </header>
 
-<section class="hero">
+<main id="contenido">
 
-```
-<div>
-
-    <h2>
-        <span>Servicios Legales</span>
-    </h2>
-
-    <p>
-        Asesoría y acompañamiento jurídico profesional
-        para proteger tus derechos e intereses.
-    </p>
-
-    <a
-        class="btn"
-        href="https://wa.me/573176360337"
-        target="_blank">
-        Solicitar Asesoría
-    </a>
-
-</div>
-```
-
+<section class="hero hero-interna">
+    <div class="wrap">
+        <div>
+            <span class="hero-eyebrow">Servicios Legales</span>
+            <h1>Asesoría jurídica para <span>proteger tus derechos</span></h1>
+            <p>
+                Asesoría y acompañamiento jurídico profesional
+                para proteger tus derechos e intereses.
+            </p>
+            <div class="hero-botones">
+                <a class="btn btn-whatsapp" href="https://wa.me/573176360337?text=Hola%20Salvavidas%20Legal,%20quiero%20solicitar%20una%20asesor%C3%ADa%20jur%C3%ADdica." target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i> Solicitar asesoría
+                </a>
+                <a class="btn btn-outline" href="index.html">← Volver al inicio</a>
+            </div>
+        </div>
+    </div>
 </section>
 
-<section class="servicios">
+<section>
+    <div class="wrap">
 
-```
-<h2>¿Cómo podemos ayudarte?</h2>
+        <div class="section-head reveal">
+            <span class="eyebrow">¿Cómo podemos ayudarte?</span>
+            <h2>Acompañamiento jurídico personalizado</h2>
+            <p>
+                En Salvavidas Legal buscamos soluciones claras y efectivas
+                para cada situación.
+            </p>
+        </div>
 
-<p style="margin-top: 15px; margin-bottom: 30px;">
-    En Salvavidas Legal brindamos acompañamiento jurídico
-    personalizado, buscando soluciones claras y efectivas
-    para cada situación.
-</p>
+        <div class="grid-servicios">
 
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-scale-balanced"></i></div>
+                <h3>Asesoría Jurídica</h3>
+                <p>Orientación profesional para analizar tu situación, conocer tus derechos y encontrar alternativas legales.</p>
+            </div>
 
-<div class="card">
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-file-signature"></i></div>
+                <h3>Contratos</h3>
+                <p>Revisión, elaboración y orientación sobre contratos para ayudarte a tomar decisiones con mayor seguridad.</p>
+            </div>
 
-    <h3>⚖ Asesoría Jurídica</h3>
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-landmark"></i></div>
+                <h3>Procesos Civiles</h3>
+                <p>Acompañamiento jurídico en situaciones relacionadas con obligaciones, conflictos y procesos civiles.</p>
+            </div>
 
-    <p>
-        Orientación profesional para analizar tu situación,
-        conocer tus derechos y encontrar alternativas legales.
-    </p>
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-people-roof"></i></div>
+                <h3>Derecho de Familia</h3>
+                <p>Orientación jurídica en asuntos relacionados con la familia y la protección de los derechos de sus integrantes.</p>
+            </div>
 
-</div>
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-coins"></i></div>
+                <h3>Cobro de Cartera</h3>
+                <p>Asesoría para la gestión y recuperación de obligaciones pendientes de pago mediante alternativas legales.</p>
+            </div>
 
+            <div class="card reveal">
+                <div class="icono"><i class="fa-solid fa-clipboard-list"></i></div>
+                <h3>Otros Servicios</h3>
+                <p>Analizamos cada caso de manera personalizada para determinar la mejor alternativa jurídica.</p>
+            </div>
 
-<div class="card">
-
-    <h3>📄 Contratos</h3>
-
-    <p>
-        Revisión, elaboración y orientación sobre contratos
-        para ayudarte a tomar decisiones con mayor seguridad.
-    </p>
-
-</div>
-
-
-<div class="card">
-
-    <h3>🏛 Procesos Civiles</h3>
-
-    <p>
-        Acompañamiento jurídico en diferentes situaciones
-        relacionadas con obligaciones, conflictos y procesos civiles.
-    </p>
-
-</div>
-
-
-<div class="card">
-
-    <h3>👨‍👩‍👧 Derecho de Familia</h3>
-
-    <p>
-        Orientación jurídica en asuntos relacionados con
-        familia y protección de los derechos de sus integrantes.
-    </p>
-
-</div>
-
-
-<div class="card">
-
-    <h3>💰 Cobro de Cartera</h3>
-
-    <p>
-        Asesoría para la gestión y recuperación de obligaciones
-        pendientes de pago mediante alternativas legales.
-    </p>
-
-</div>
-
-
-<div class="card">
-
-    <h3>📋 Otros Servicios</h3>
-
-    <p>
-        Analizamos cada caso de manera personalizada para
-        determinar la mejor alternativa jurídica.
-    </p>
-
-</div>
-```
-
+        </div>
+    </div>
 </section>
 
-<section class="confianza">
+<section class="alt">
+    <div class="wrap">
 
-```
-<h2>¿Por qué elegirnos?</h2>
+        <div class="section-head reveal">
+            <span class="eyebrow">Confianza</span>
+            <h2>¿Por qué elegirnos?</h2>
+        </div>
 
-<div class="estadisticas">
+        <div class="beneficios">
+            <div class="beneficio reveal">
+                <h3>✓ Atención personalizada</h3>
+                <p>Escuchamos tu caso y lo analizamos con detalle.</p>
+            </div>
+            <div class="beneficio reveal">
+                <h3>✓ Orientación profesional</h3>
+                <p>Te explicamos tus opciones de forma clara y sencilla.</p>
+            </div>
+            <div class="beneficio reveal">
+                <h3>✓ Acompañamiento durante el proceso</h3>
+                <p>Estamos contigo en cada etapa hasta resolver tu situación.</p>
+            </div>
+        </div>
 
-    <div class="dato">
+    </div>
+</section>
 
-        <h3>✓</h3>
+<section class="cta-banda">
+    <div class="wrap reveal">
+        <h2>Solicita una asesoría</h2>
+        <p>Escríbenos por WhatsApp o visítanos: Cra 90 # 146B - 39.</p>
+        <a class="btn" href="https://wa.me/573176360337" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp
+        </a>
+    </div>
+</section>
 
-        <p>
-            Atención personalizada
-        </p>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+
+        <div class="footer-brand">
+            <img src="img/logo-completo.png" alt="Salvavidas Legal" width="150" height="155">
+            <p>Plataforma integral de servicios legales e inmobiliarios para personas y empresas.</p>
+        </div>
+
+        <div>
+            <h4>Enlaces rápidos</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="legal.html">Servicios Legales</a></li>
+                <li><a href="insolvencia.html">Insolvencia Económica</a></li>
+                <li><a href="inmobiliaria.html">Inmobiliaria</a></li>
+                <li><a href="seguros.html">Seguros</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Contacto</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Cra 90 # 146B - 39</p>
+            <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/573176360337" target="_blank" rel="noopener">317 636 0337</a></p>
+            <p><i class="fa-solid fa-envelope"></i> <a href="mailto:casti12llo@hotmail.com">casti12llo@hotmail.com</a></p>
+        </div>
 
     </div>
 
-
-    <div class="dato">
-
-        <h3>✓</h3>
-
-        <p>
-            Orientación profesional
-        </p>
-
+    <div class="footer-bottom">
+        © 2026 SALVAVIDAS LEGAL. Todos los derechos reservados.
     </div>
+</footer>
 
-
-    <div class="dato">
-
-        <h3>✓</h3>
-
-        <p>
-            Acompañamiento durante el proceso
-        </p>
-
-    </div>
-
-</div>
-
-    ```
-
-</section>
-
-<section class="contacto">
-
-```
-<h2>Solicita una asesoría</h2>
-
-<p>
-    📞 Teléfono / WhatsApp:
-    <strong>317 636 0337</strong>
-</p>
-    
-<p>
-    📍 Dirección:
-    <strong>Cra 90 # 146B - 39</strong>
-</p>
-    
-<p>
-    ✉️ Correo:
-    <strong>casti12llo@hotmail.com</strong>
-</p>
-
-<a
-    href="https://wa.me/573176360337"
-    class="btn"
-    target="_blank">
-    Contactar por WhatsApp
+<a href="https://wa.me/573176360337?text=Hola%20Salvavidas%20Legal,%20quiero%20solicitar%20una%20asesor%C3%ADa."
+   class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
 </a>
 
-<br><br>
-
-<a href="index.html" class="red">
-    ← Volver a SALVAVIDAS LEGAL
-</a>
-```
-
-</section>
-
+<script src="js/main.js"></script>
 </body>
 
 </html>
